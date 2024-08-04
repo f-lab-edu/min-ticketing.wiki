@@ -24,7 +24,13 @@
 | D-03 |       | 마이페이지   | 주문 취소     | 로그인된 사용자는 아직 하지 않은 공연의 주문을 취소할 수 있다.               | 주문 내역 ID                                | -                                                     | 공연 전까지만 주문 취소 가능           |
 | E-01 |       | 대기 큐      | 대기 큐       | 사용자의 요청이 몰릴 경우 대기 큐를 통해 웹 페이지 입장시 대기하도록 한다.    |                                             | -                                                     | -                                      |
 
+### Domain Model
+![DomainModel](https://github.com/user-attachments/assets/fde70c75-2a6c-4776-94f4-40b262104827)
+
 
 
 ## 설계
+
+### Class Diagram
+![classDiagram](https://github.com/user-attachments/assets/1d1d63e1-b503-4012-aec7-b61c85423401)
 
