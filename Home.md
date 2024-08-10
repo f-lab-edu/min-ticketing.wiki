@@ -32,4 +32,4 @@
 ## 설계
 
 ### Class Diagram
-![classDiagram](https://github.com/user-attachments/assets/74ad3a5b-e80a-427d-8193-34d1bf429c58)
+![class_diagram](https://github.com/user-attachments/assets/ce3547e3-a2b1-4fc0-88bc-f55c05b1757f)
