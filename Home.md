@@ -3,6 +3,10 @@
 - 해당 페이지는 Min-Ticketing 프로젝트의 위키 페이지입니다.
 - 프로젝트 기획 문서, 설계서 등이 포함되어 있습니다.
 
+## 프로젝트 아키텍쳐
+![image](https://github.com/user-attachments/assets/5476872f-6b77-49fb-bb3d-08a0ea556d85)
+
+
 
 ## 기획
 
