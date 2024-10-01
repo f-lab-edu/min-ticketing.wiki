@@ -4,7 +4,8 @@
 - 프로젝트 기획 문서, 설계서 등이 포함되어 있습니다.
 
 ## 프로젝트 아키텍쳐
-![image](https://github.com/user-attachments/assets/5476872f-6b77-49fb-bb3d-08a0ea556d85)
+
+![image](https://github.com/user-attachments/assets/d260c45c-91de-4118-b903-77e31acca13e)
 
 
 
