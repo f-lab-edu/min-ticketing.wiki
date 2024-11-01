@@ -39,4 +39,5 @@
 ## 설계
 
 ### Class Diagram
-![class_diagram](https://github.com/user-attachments/assets/ce3547e3-a2b1-4fc0-88bc-f55c05b1757f)
+![image](https://github.com/user-attachments/assets/fa8df9e9-2a44-4661-b9b5-7dc42c6d9bcf)
+
