@@ -31,11 +31,6 @@
 | D-03 |       | 마이페이지   | 주문 취소     | 로그인된 사용자는 아직 하지 않은 공연의 주문을 취소할 수 있다.               | 주문 내역 ID                                | -                                                     | 공연 전까지만 주문 취소 가능           |
 
 
-### Domain Model
-![DomainModel](https://github.com/user-attachments/assets/fde70c75-2a6c-4776-94f4-40b262104827)
-
-
-
 ## 설계
 
 ### Class Diagram
