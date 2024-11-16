@@ -21,7 +21,7 @@
 - `Spring Boot`, `Spring Web MVC` `Spring Data JPA`
 - `MySQL`, `Redis`, `ElasticSearch`
 - `koTest`, `mockk`
-- `Grafana`, `Prometheus`, `Loki`, `Grafana Tempo`
+- `Grafana`, `Prometheus`, `ELK Stack`
 
 
 ## 🤔 프로젝트 주요 관심사
@@ -52,7 +52,8 @@
 
 ## 프로젝트 아키텍쳐
 
-![image](https://github.com/user-attachments/assets/d260c45c-91de-4118-b903-77e31acca13e)
+![image](https://github.com/user-attachments/assets/c3491b49-5834-4629-853c-9164232661f9)
+
 
 
 
